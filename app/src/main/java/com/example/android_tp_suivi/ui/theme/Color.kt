@@ -2,10 +2,15 @@ package com.example.android_tp_suivi.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val Teal40 = Color(0xFF00696B)
+val TealContainer40 = Color(0xFF9CF1F3)
+val Slate40 = Color(0xFF4A6363)
+val Amber40 = Color(0xFF7A5900)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val Teal80 = Color(0xFF80D4D6)
+val TealContainer80 = Color(0xFF004F51)
+val Slate80 = Color(0xFFB0CCCC)
+val Amber80 = Color(0xFFF1BF48)
+
+val SurfaceLight = Color(0xFFF4FAFA)
+val SurfaceDark = Color(0xFF0E1415)
