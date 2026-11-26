@@ -18,29 +18,29 @@ data class Profile(
 )
 
 val sampleProfile = Profile(
-    name = "Karim Dupont",
-    role = "Développeur Android junior",
-    bio = "Étudiant en développement mobile, à la recherche d'un stage de 3 mois. " +
-            "J'aime construire des interfaces claires avec Jetpack Compose.",
-    email = "karim.dupont@example.com",
-    location = "Lyon, France",
-    availability = "Disponible dès janvier",
-    skills = listOf("Kotlin", "Jetpack Compose", "Material 3", "Git", "Java", "SQL"),
+    name = "Amir N.",
+    role = "Développeur full-stack",
+    bio = "Développeur mobile et web, j'aime construire des produits complets, " +
+            "de l'interface à l'infrastructure.",
+    email = "kd63799@gmail.com",
+    location = "Marseille, France",
+    availability = "Actuellement en poste",
+    skills = listOf("Kotlin", "SwiftUI", "NestJS", "React TS", "DevOps"),
     projects = listOf(
         Project(
-            name = "Product Explorer",
-            description = "Catalogue de produits avec écran de détail et liste d'accueil.",
-            stack = "Kotlin · Compose"
+            name = "Indet",
+            description = "Plateforme de blog pour les artistes indépendants.",
+            stack = "React · NestJS"
         ),
         Project(
-            name = "Suivi d'habitudes",
-            description = "Application de suivi quotidien avec rappels et statistiques simples.",
-            stack = "Kotlin · Material 3"
+            name = "Port Sniffer",
+            description = "Outil d'analyse des ports réseau ouverts.",
+            stack = "Rust"
         ),
         Project(
-            name = "Gestion de notes",
-            description = "Projet de cours en Java : saisie et moyenne des notes par matière.",
-            stack = "Java · SQL"
+            name = "AIPM",
+            description = "Gestionnaire de prompts IA.",
+            stack = "NestJS"
         )
     )
 )

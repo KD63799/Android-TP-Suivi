@@ -13,4 +13,6 @@ val Slate80 = Color(0xFFB0CCCC)
 val Amber80 = Color(0xFFF1BF48)
 
 val SurfaceLight = Color(0xFFF4FAFA)
+val VariantLight = Color(0xFFDAE4E4)
 val SurfaceDark = Color(0xFF0E1415)
+val VariantDark = Color(0xFF3F4949)

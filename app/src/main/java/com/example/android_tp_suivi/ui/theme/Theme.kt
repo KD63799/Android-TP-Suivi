@@ -12,7 +12,8 @@ private val DarkColorScheme = darkColorScheme(
     secondary = Slate80,
     tertiary = Amber80,
     background = SurfaceDark,
-    surface = SurfaceDark
+    surface = SurfaceDark,
+    surfaceVariant = VariantDark
 )
 
 private val LightColorScheme = lightColorScheme(
@@ -21,7 +22,8 @@ private val LightColorScheme = lightColorScheme(
     secondary = Slate40,
     tertiary = Amber40,
     background = SurfaceLight,
-    surface = SurfaceLight
+    surface = SurfaceLight,
+    surfaceVariant = VariantLight
 )
 
 @Composable
